@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automation Platform - Dashboard</title>
+    <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>Application & Automation Development Platform</h1>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h2>Dashboard</h2>
+            </div>
+            <p>Welcome to the Automation Platform. Use the API endpoints at <strong>/swagger</strong> for full documentation.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h3>Quick Actions</h3>
+            </div>
+            <button class="btn btn-primary" onclick="window.location.href='/swagger'">View API Documentation</button>
+            <button class="btn btn-success" onclick="document.getElementById('fileUpload').click()">Import Excel File</button>
+            <input type="file" id="fileUpload" style="display:none" accept=".xlsx,.xls" onchange="handleFileUpload(event)">
+            <div id="uploadStatus"></div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h3>Requirements</h3>
+            </div>
+            <div id="requirementsTable"></div>
+        </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
